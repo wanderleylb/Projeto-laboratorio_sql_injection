@@ -1,0 +1,11 @@
+Atividade prática para os alunos
+Proponha que cada aluno:
+1. Execute o login com as credenciais corretas.
+2. Teste uma senha incorreta.
+3. Selecione o modo vulnerável e realize o teste de injeção.
+4. Repita o teste no modo protegido.
+5. Compare as consultas SQL apresentadas.
+6. Explique por que a parametrização é importante.
+Conclusão da aula: O objetivo é mostrar que uma aplicação pode parecer funcionar perfeitamente, mas apresentar falhas que comprometem sua segurança.
+
+Importante: este projeto é um simulador didático. Ele não executa SQL real, não se conecta a banco de dados e não demonstra uma exploração real. Em uma aplicação PHP com banco de dados, a proteção deve ser implementada com consultas parametrizadas, por exemplo, utilizando PDO.

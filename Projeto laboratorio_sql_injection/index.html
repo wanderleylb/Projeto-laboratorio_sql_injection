@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Laboratório SQL Injection</title>
+
+    <!-- Arquivo responsável pelo visual -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛡️ Laboratório SQL Injection</h1>
+
+        <p>Simulador de segurança de login</p>
+
+        <!-- Seleção do tipo de sistema -->
+        <label>Escolha o modo de teste:</label>
+
+        <select id="modo">
+
+            <option value="vulneravel">
+                Sistema Vulnerável
+            </option>
+
+            <option value="protegido">
+                Sistema Protegido
+            </option>
+
+        </select>
+
+        <hr>
+
+        <h2>Login do Sistema</h2>
+
+        <!-- Campo de usuário -->
+        <input
+            type="text"
+            id="usuario"
+            placeholder="Digite o usuário"
+        >
+
+        <!-- Campo de senha -->
+        <input
+            type="text"
+            id="senha"
+            placeholder="Digite a senha"
+        >
+
+        <!-- Botão para realizar o teste -->
+        <button onclick="verificarLogin()">
+            Testar Login
+        </button>
+
+        <!-- Resultado do teste -->
+        <div id="resultado"></div>
+
+        <!-- Exemplo de consulta simulada -->
+        <div class="consulta">
+
+            <h3>Consulta SQL simulada</h3>
+
+            <p id="codigoSQL">
+                A consulta aparecerá aqui.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
